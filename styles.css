@@ -1,0 +1,27 @@
+
+.container{
+    background-color: antiquewhite;
+    width: 17rem;
+    height: 20rem;
+    margin-left: 7rem;
+    margin-top: 2rem;
+    border-width: 1px;
+    border-color: black;
+    border-style: solid;
+    padding-left: 15px;
+    position: relative;
+}
+
+
+.box{
+    background-color: darkblue;
+    width: 17rem;
+    height: 20rem;
+    margin-left: 7rem;
+    margin-top: 2rem;
+    border-width: 1px;
+    border-color: black;
+    border-style: solid;
+    padding-left: 15px;
+    position: absolute;
+}
